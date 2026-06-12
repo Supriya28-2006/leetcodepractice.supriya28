@@ -1,1 +1,1 @@
-# leetcodepractice.supriya28
+https://leetcode.com/problems/two-sum
